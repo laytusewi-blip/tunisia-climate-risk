@@ -24,9 +24,7 @@ jobs:
           pip install pytest ruff
 
       - name: Lint with ruff
-        run: ruff check --fix --exit-non-zero-on-fix .
+        run: ruff check .
 
       - name: Run unit tests
-        run: pytest
-        - name: Run unit tests
         run: python -m pytest
