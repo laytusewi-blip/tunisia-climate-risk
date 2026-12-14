@@ -1,10 +1,10 @@
 """Visualization Module."""
 
 import folium
-from folium import plugins
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
+from folium import plugins
 
 
 class MapVisualizer:

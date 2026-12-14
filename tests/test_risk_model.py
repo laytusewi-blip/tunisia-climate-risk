@@ -1,4 +1,5 @@
 import pytest
+
 from risk_model import ClimateRiskModel, PremiumCalculator
 
 
