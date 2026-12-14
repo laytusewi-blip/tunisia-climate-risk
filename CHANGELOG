@@ -1,0 +1,12 @@
+# Changelog
+
+## [0.2.0] - 2026-12-14
+
+### Added
+- GitHub Actions CI with `ruff` linting and `pytest` unit tests
+- Unit tests in `tests/test_risk_model.py`
+- `README.md`, `LICENSE`, and `CONTRIBUTING.md`
+
+### Changed
+- Fixed `ruff` lint and import issues across source and test files
+- Ran tests via `python -m pytest` so root modules import in CI
