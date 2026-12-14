@@ -1,10 +1,11 @@
 """Tunisia Climate Risk Assessment System - Enhanced"""
+import pandas as pd
 import streamlit as st
-import pandas as pd 
-from data_loader import get_data_loader
-from risk_model import get_risk_model, get_premium_calculator
-from visualization import MapVisualizer, ChartVisualizer
 from streamlit_folium import st_folium
+
+from data_loader import get_data_loader
+from risk_model import get_premium_calculator, get_risk_model
+from visualization import ChartVisualizer, MapVisualizer
 
 st.set_page_config(page_title="Tunisia Climate Risk", page_icon="🌍", layout="wide")
 

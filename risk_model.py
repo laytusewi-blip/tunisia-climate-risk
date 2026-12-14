@@ -2,10 +2,10 @@
 
 import numpy as np
 import pandas as pd
+import xgboost as xgb
 from sklearn.ensemble import RandomForestRegressor
 from sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score
 from sklearn.model_selection import train_test_split
-import xgboost as xgb
 
 ZONE_SEVERITY_MAP = {"Low": 0, "Medium": 1, "High": 2}
 WILDFIRE_ZONE_POINTS = {"Low": 0, "Medium": 25, "High": 45}
